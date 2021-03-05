@@ -23,6 +23,7 @@ If the time information should be utilized for the resulting filename.
 
 ### Please define description
 Define a description for the document. This will be found within the resulting filename within the archive.
+Quick description words: You can define recurring description words (in the preferences) for quick access.
 
 ### Please select tags
 By selecting "speaking" tags you will make it easier to find your documents in your archive. The tags will also be part of the resulting filename.
